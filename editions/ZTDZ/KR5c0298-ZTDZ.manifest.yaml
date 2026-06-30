@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0298/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0298/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 丹房須知
+  date: '2015-08-29 00:55:42.881100'
+  source:
+    repository: kanripo
+    path: KR5c0298
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0298_000-ZTDZ.yaml, hash: 'sha256:d05b6e0b4757a81eeaa52a105342acd1a2d017fc1ed0105cc7557136a884ede6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0298_000-ZTDZ.markers.yaml, hash: 'sha256:a3035832d68f682acdca3f8a7c4d37313872446fe71d2e44d02a626554bea110'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0298_SJB_000-190057a
+    span:
+    - body
+    - 0
+    - 3686
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:26a02d51d5f79f609fa2e7ac4f744d9ce10c23c1ce67d4a91fade950fb479864
