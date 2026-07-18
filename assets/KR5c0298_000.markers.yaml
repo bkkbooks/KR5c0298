@@ -322,6 +322,7 @@ markers:
   - {type: line-break, offset: 896, content: '', id: KR5c0298_HFL_000-004a01}
   - {type: page-break, offset: 896, content: '', id: KR5c0298_SJB_000-190058a, image: sjb/19/190058a.png}
   - {type: punctuation, offset: 904, content: (, id: KR5c0298_krp_000-bkkpn1}
+  - {type: voice, offset: 904, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 905, content: ), id: KR5c0298_krp_000-bkkpn2}
   - {type: substitution, offset: 907, original: 旣, replacement: 既, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19499}}
   - {type: 'kr:newline', offset: 911, content: '
@@ -329,6 +330,7 @@ markers:
       ', id: KR5c0298_krp_000-bkkkrnewl67}
   - {type: line-break, offset: 911, content: '', id: KR5c0298_HFL_000-004a02}
   - {type: punctuation, offset: 919, content: (, id: KR5c0298_krp_000-bkkpn3}
+  - {type: voice, offset: 919, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 920, content: ), id: KR5c0298_krp_000-bkkpn4}
   - {type: substitution, offset: 920, original: 脚, replacement: 腳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20810}}
   - {type: 'kr:newline', offset: 928, content: '
@@ -563,6 +565,7 @@ markers:
   - {type: line-break, offset: 1491, content: '', id: KR5c0298_HFL_000-006a08}
   - {type: indent, offset: 1491, content: 　　　, id: KR5c0298_krp_000-bkkind14}
   - {type: punctuation, offset: 1495, content: (, id: KR5c0298_krp_000-bkkpn5}
+  - {type: voice, offset: 1495, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1497, content: ), id: KR5c0298_krp_000-bkkpn6}
   - {type: 'kr:newline', offset: 1497, content: '
 
@@ -1491,4 +1494,4 @@ markers:
 
       ', id: KR5c0298_krp_000-bkkkrnewl307}
   back: []
-hash: sha256:5670e01016ddcde20a9e464940a0230c7eff5fc7b47ee1e0be7c8fed617d35ac
+hash: sha256:4e131a4550cf5034b74df22f60e610910fbd05468ead1d110b4b61070b632e27
